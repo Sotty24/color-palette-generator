@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif; /* Applying font */
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+
+}
+.container{ 
+    text-align: center;
+}
+
+h1{
+    margin-top: 20px;/* space below the heading */
+    color: #333;
+}
+
+.palette{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+/* Each color box designed this way */
+.color-box{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    transition: transform 0.2s ease; /* smooth hover animation */
+    cursor: pointer;
+}
+.color-box:hover{
+    transform: scale(1.1); /* slightly enlarge box when hovered */
+}
+button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+/* hover effect for button */
+button:hover{
+    background-color: #555;
+}
